@@ -40,7 +40,7 @@ func main() {
 
 	//configurar las rutas
 	http.HandleFunc("/books", bookHander.HandleBook)
-	http.HandleFunc("/books/", bookHander.HandleBokById)
+	http.HandleFunc("/books/", bookHander.HandleBookById)
 
 	fmt.Println("Servidor ejecutandoce en http://localhost:8080")
 	fmt.Println("Api Endpoints:")
