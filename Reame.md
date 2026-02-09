@@ -61,3 +61,8 @@ APIRESTWHITGO/
 
 
 //https://www.youtube.com/watch?v=ID9NZ88JeOE&t=8247s
+
+
+
+go test -v ./...
+git rm --cached go.mod
