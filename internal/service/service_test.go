@@ -40,8 +40,18 @@ func TestCrearLibro_SinTitulo(t *testing.T) {
 // TestObtenerTodos verifica obtención de todos los libros
 func TestObtenerTodos(t *testing.T) {
 	s := New(newMockStore())
-	s.CrearLibro(model.Libro{Titulo: "L1", Autor: "A1"})
-	s.CrearLibro(model.Libro{Titulo: "L2", Autor: "A2"})
+	s.CrearLibro(
+		model.Libro{
+			Titulo: "L1", 
+			Autor: "A1"
+	}
+	)
+	s.CrearLibro(
+		model.Libro{
+			Titulo: "L2", 
+			Autor: "A2"
+		}
+	)
 
 	libros, err := s.ObtentodosLosLibros()
 

@@ -42,6 +42,7 @@ func main() {
 	http.HandleFunc("/books", bookHander.HandleBook)
 	http.HandleFunc("/books/", bookHander.HandleBookById)
 
+
 	fmt.Println("Servidor ejecutandoce en http://localhost:8080")
 	fmt.Println("Api Endpoints:")
 	fmt.Println(" GET    /books      - Obtener todos los libros ")
@@ -51,5 +52,5 @@ func main() {
 	fmt.Println(" DELETE /books/{id} - Eliminar un libro")
 
 	//Empezar y escuchar al servidor
-	log.Fatal(http.ListenAndServe(":8000", nil))
+	log.Fatal(http.ListenAndServe(":8080", nil))
 }

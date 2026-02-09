@@ -25,7 +25,7 @@ var _ store.Store = (*mockStore)(nil)
 //newMockStore crea un mockStore vacío (contructor vacio)
 func newMockStore() *mockStore {
 	return &mockStore{
-		libros: make(map[int]*model.Libro),
+		libros: make(map[int]*model.Libro),//CREA EL ARREGLO
 		nextID: 1,
 	}
 }
@@ -34,7 +34,7 @@ func newMockStore() *mockStore {
 func (m *mockStore) GetAll() ([]*model.Libro, error) {
 	var result []*model.Libro
 	for _, libro := range m.libros {
-		result = append(result, libro)
+		result = append(result, libro)//AGREGA AL FINAL DEL ARREGLO
 	}
 	return result, nil
 }
